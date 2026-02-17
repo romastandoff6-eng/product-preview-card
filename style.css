@@ -1,0 +1,175 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+}
+
+body {
+    font-family: "Montserrat", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.6;
+    color: #000;
+    background-color: #F3EAE3;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* align-items: flex-start;
+    justify-content: flex-start; */
+    padding: 30px;
+}
+
+a {
+    text-decoration: none;
+}
+
+.font-2 {
+    font-family: "Fraunces", serif;
+}
+
+.card-product {
+    line-height: 32px;
+    display: flex;
+    gap: 32px;
+    border-radius: 10px;
+    background-color: white;
+    overflow: hidden;
+    max-width: 600px;
+}
+
+@media (max-width: 768px) {
+    .card-product {
+        flex-direction: column;
+        gap: 0
+    }
+}
+
+.card-product__left {}
+
+.card-product__img {
+    height: 450px;
+    display: block;
+}
+
+.img-desktop {
+    display: block;
+}
+
+.img-mobile {
+    display: none
+}
+
+@media (max-width: 768px) {
+    .img-desktop {
+        display: none;
+    }
+
+    .img-mobile {
+        display: block;
+        width: 100%;
+        height: auto
+    }
+}
+
+
+
+.card-product__right {
+    padding-right: 33px;
+}
+
+@media (max-width: 768px) {
+    .card-product__right {
+        padding: 30px
+    }
+}
+
+.card-product__category {
+    color: #727179;
+    text-transform: uppercase;
+    font-size: 12px;
+    letter-spacing: 5px;
+    margin-top: 23px;
+}
+
+@media (max-width: 768px) {
+    .card-product__category {
+        margin-top: 0px;
+    }
+
+}
+
+.card-product__title {
+    font-size: 32px;
+    font-weight: 800;
+    letter-spacing: 2.3px;
+    margin-top: 11px;
+}
+
+.card-product__text {
+    margin-top: 23px;
+    line-height: 23px;
+    color: #727179;
+    font-size: 15px;
+    font-weight: 500;
+    letter-spacing: -0.53px;
+}
+
+.card-product__price {
+    padding-top: 31px;
+}
+
+.card-product__price-num {
+    color: #3D7E66;
+    font-size: 34px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.card-product__price-old-num {
+    font-weight: 500;
+    font-size: 13px;
+    color: #696969;
+    margin: 0;
+    display: inline-block;
+    position: relative;
+    top: -8px;
+    right: -14px;
+    text-decoration: line-through;
+}
+
+
+.card-product__button {
+    color: white;
+    background-color: #3F8068;
+    height: 48px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: 500;
+    gap: 10px;
+    letter-spacing: -0.2px;
+    margin-top: 21px;
+    transition: 0.25s;
+}
+
+.card-product__button:hover {
+    background-color: #1a4031;
+}
+
+.attribution {
+    font-size: 11px;
+    text-align: center;
+    display: none;
+}
+
+.attribution a {
+    color: hsl(228, 45%, 44%);
+}
